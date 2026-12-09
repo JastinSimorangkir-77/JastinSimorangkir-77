@@ -60,17 +60,17 @@
 <div align="center">
 
   <b>Bahasa Pemrograman</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css" height="48" alt="Bahasa Pemrograman" />
+  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript" height="48" alt="Bahasa Pemrograman" />
 
   <br />
 
   <b>Framework &amp; Library</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap" height="48" alt="Framework dan Library" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,taildwind" height="48" alt="Framework dan Library" />
 
   <br />
 
   <b>Database &amp; Tools</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" height="48" alt="Database dan Tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,laragon" height="48" alt="Database dan Tools" />
 
 </div>
 
