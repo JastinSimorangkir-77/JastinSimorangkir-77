@@ -62,15 +62,24 @@
   <b>Bahasa Pemrograman</b><br /><br />
   <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript" height="48" alt="Bahasa Pemrograman" />
 
-  <br />
+  <br /><br />
 
-  <b>Framework &amp; Library</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,taildwind" height="48" alt="Framework dan Library" />
+  <b>Framework, Library &amp; Templating</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,tailwind" height="48" alt="Framework dan Library" /><br />
+  <img src="https://img.shields.io/badge/Laravel_Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Blade" />
 
-  <br />
+  <br /><br />
 
-  <b>Database &amp; Tools</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,laragon" height="48" alt="Database dan Tools" />
+  <b>Database &amp; Backend Services</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" height="48" alt="Database dan Backend Services" />
+
+  <br /><br />
+
+  <b>Tools, Environment &amp; API</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,laragon" height="48" alt="Tools dan Environment" /><br />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP" />
+  <img src="https://img.shields.io/badge/RapidAPI-0055DA?style=flat-square&logo=rapidapi&logoColor=white" alt="RapidAPI" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google AI Studio" />
 
 </div>
 
@@ -123,7 +132,6 @@
   <img src="https://streak-stats.demolab.com?user=JastinSimorangkir-77&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
   <br /><br />
-
 
   <!-- Animasi ular: muncul setelah workflow "Generate Snake Animation" dijalankan (tab Actions) -->
   <picture>
