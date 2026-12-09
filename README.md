@@ -59,8 +59,7 @@
 
 <div align="center">
 
-  <b>Bahasa Pemrograman</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,blade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="48" />
+  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,blade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="80" />
 
 </div>
 
