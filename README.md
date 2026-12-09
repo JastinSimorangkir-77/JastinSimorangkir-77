@@ -53,7 +53,7 @@
 <h2 align="center">🛠️ Tech Stack &amp; Tools</h2>
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,laravelblade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="100" />
+  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,nodejs,nextjs,laravel,flutter,bootstrap,tailwind,mysql,sqlite,supabase,git,github,vscode,visualstudio,figma,"/>
 
 </div>
 
