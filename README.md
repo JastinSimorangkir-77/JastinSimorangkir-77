@@ -48,22 +48,16 @@
   </tr>
 </table>
 
-<p align="center">
-  <b>Alur kerja saya</b><br />
-  📝 Analisis &nbsp;→&nbsp; 📐 Flowchart &amp; Use Case &nbsp;→&nbsp; 🗄️ Desain Database &nbsp;→&nbsp; 💻 Coding &nbsp;→&nbsp; 🧪 Testing &nbsp;→&nbsp; 🚀 Deploy
-</p>
+<br/>
 
 <h2 align="center">🛠️ Tech Stack &amp; Tools</h2>
-
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,blade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="100" />
+  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,laravelblade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="100" />
 
 </div>
 
 <br />
-
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
 <h2 align="center">📊 Aktivitas GitHub</h2>
 
@@ -81,23 +75,9 @@
   </picture>
 
 </div>
-
+<br/>
+<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 <br />
-
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
-
-<h2 align="center">🎯 Target Belajar 2026</h2>
-
-<p align="center">
-  ✅ Membangun aplikasi web full-stack dengan Laravel<br />
-  ✅ Membuat aplikasi mobile pertama dengan Flutter<br />
-  ⬜ Menguasai REST API (membuat dan mengonsumsi)<br />
-  ⬜ Menulis unit test &amp; feature test di Laravel<br />
-  ⬜ Deploy aplikasi ke server/hosting sungguhan<br />
-  ⬜ Berkontribusi pada proyek open source
-</p>
-
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
 <h2 align="center">📫 Kontak &amp; Kolaborasi</h2>
 
