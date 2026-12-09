@@ -53,55 +53,15 @@
   📝 Analisis &nbsp;→&nbsp; 📐 Flowchart &amp; Use Case &nbsp;→&nbsp; 🗄️ Desain Database &nbsp;→&nbsp; 💻 Coding &nbsp;→&nbsp; 🧪 Testing &nbsp;→&nbsp; 🚀 Deploy
 </p>
 
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
-
 <h2 align="center">🛠️ Tech Stack &amp; Tools</h2>
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,blade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="80" />
+  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,blade,laravel,flutter,bootstrap,taildwind,mysql,sqlite,supabase,git,github,vscode,vsstudio,laragon,xampp,rapidapi,googlegemini" height="100" />
 
 </div>
 
 <br />
-
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
-
-<h2 align="center">🚀 Proyek Pilihan</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎟️ <a href="https://github.com/JastinSimorangkir-77/Evontra">Evontra</a></h3>
-      <p>Platform manajemen dan pemesanan tiket event berbasis web: katalog event, pendaftaran penyelenggara, dan e-ticket QR Code.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ <a href="https://github.com/JastinSimorangkir-77/TugasKu">TugasKu</a></h3>
-      <p>Aplikasi mobile untuk mencatat, mengelompokkan, dan mengingatkan tugas serta tenggat waktu secara terorganisir.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/JastinSimorangkir-77/Sembakoci">Sembakoci</a></h3>
-      <p>Aplikasi katalog dan pemesanan warung sembako online untuk mempermudah akses kebutuhan harian.</p>
-      <img src="https://img.shields.io/badge/Web%20Development-0F766E?style=flat-square" alt="Web Development" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/JastinSimorangkir-77/HealthCivic">HealthCivic</a></h3>
-      <p>Portal informasi dan layanan kesehatan masyarakat berbasis web.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-    </td>
-  </tr>
-</table>
-
-<!-- CATATAN: samakan nama repo pada tautan proyek dengan nama repository aslimu agar tidak 404. -->
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
