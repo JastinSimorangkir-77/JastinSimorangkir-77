@@ -52,9 +52,17 @@
 
 <h2 align="center">🛠️ Tech Stack &amp; Tools</h2>
 <div align="center">
-
-  <img src="https://skillicons.dev/icons?i=php,dart,js,python,html,css,typescript,nodejs,nextjs,laravel,flutter,bootstrap,tailwind,mysql,sqlite,supabase,git,github,vscode,visualstudio,figma,"/>
-
+<br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,typescript,nodejs,nextjs,alpinejs,php,bootstrap,tailwind,laravel,flutter,dart,mysql,sqlite,postgres,supabase,git,github,vscode,visualstudio,figma"/>
+ <br /> <br /> <br />
+  <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=serverless&logoColor=white" alt="Laragon" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+  <img src="https://img.shields.io/badge/RapidAPI-0055DA?style=for-the-badge&logo=fastapi&logoColor=white" alt="RapidAPI" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
+  <br />
+  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" alt="OBS Studio" />
+  <img src="https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Riverpod" />
+<img src="https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="draw.io" />
 </div>
 
 <br />
