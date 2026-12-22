@@ -53,7 +53,7 @@
 <h2 align="center">🛠️ Tech Stack &amp; Tools</h2>
 <div align="center">
 <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,typescript,nodejs,nextjs,alpinejs,php,bootstrap,tailwind,laravel,flutter,dart,mysql,sqlite,postgres,supabase,git,github,vscode,visualstudio,figma"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,typescript,nodejs,nextjs,alpinejs,php,bootstrap,tailwind,laravel,flutter,dart,mysql,sqlite,postgres,supabase,git,github,vscode,visualstudio,figma,markdown,firebase"/>
  <br /> <br /> <br />
   <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=serverless&logoColor=white" alt="Laragon" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
